@@ -2,7 +2,7 @@
 ## 2. Test bench
 ### 2.1. Normal
 ### 2.2. Ficheros
-Los códgios de test bench se encuentran en [este directorio](https://github.com/IvanCS-Chenfu/VHDL/tree/main/Simulaci%C3%B3n%20Vivado/Ficheros%20de%20Est%C3%ADmulos) y son archivos .vhd. El código que vamos a comentar es [el siguiente] (https://github.com/IvanCS-Chenfu/VHDL/blob/main/Simulaci%C3%B3n%20Vivado/Ficheros%20de%20Est%C3%ADmulos/ROM_Estimulos.txt) 
+Los códgios de test bench se encuentran en [este directorio](https://github.com/IvanCS-Chenfu/VHDL/tree/main/Simulaci%C3%B3n%20Vivado/Ficheros%20de%20Est%C3%ADmulos) y son archivos .vhd. El código que vamos a comentar es [el siguiente](https://github.com/IvanCS-Chenfu/VHDL/blob/main/Simulaci%C3%B3n%20Vivado/Ficheros%20de%20Est%C3%ADmulos/ROM_Estimulos.txt) 
 
 En un principio añadimos en la arquitectura del Test_Bench las entidades de las cuales queremos realizar el test bench. Lo unico que cambiaremos es que en vez de poner ```entity``` podnremos ```component```
 
