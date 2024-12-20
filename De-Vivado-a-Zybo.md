@@ -43,3 +43,13 @@ set_property -dict { PACKAGE_PIN D18   IOSTANDARD LVCMOS33 } [get_ports { salida
 .
 .
 ```
+
+# 3. Generar Archivo Bitstream
+![image](https://github.com/user-attachments/assets/d7262cb7-43b8-42b1-9460-e30100bdd426)
+![image](https://github.com/user-attachments/assets/053fe984-6a60-47aa-b445-79d93f68f741)
+![image](https://github.com/user-attachments/assets/a0326c58-30ec-4caa-aadf-238cc6932630)
+
+
+# 4. Añadir Archivo Bitstream a la Zybo
+![image](https://github.com/user-attachments/assets/6c155e07-4928-4544-9b50-b215afd210be)
+
