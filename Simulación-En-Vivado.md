@@ -27,6 +27,9 @@ A continuación añadiremos todas las señales, variables y constantes necesaria
 
 ```vhd
 constant n : integer := 3;
+constant SEMI_PERIODO : Time := 10ns;
+constant PERIODO : Time := 2*SEMI_PERIODO;
+
 signal Direccion: std_logic_vector(n-1 downto 0);
 signal Dato_ROM: std_logic_vector(N_Bits_Dato-1 downto 0);
 signal Dato_MUX: std_logic_vector(N_Bits_Dato-1 downto 0);
