@@ -2,7 +2,7 @@
 ## 2. Test bench
 ### 2.1. Normal
 ### 2.2. Ficheros
-Los códgios que vamos a comentar se encuentran en [este directorio](https://github.com/IvanCS-Chenfu/VHDL/tree/main/Simulaci%C3%B3n%20Vivado/TestBench%20Ficheros) y son archivos .vhd. 
+Los códgios de test bench se encuentran en [este directorio](https://github.com/IvanCS-Chenfu/VHDL/tree/main/Simulaci%C3%B3n%20Vivado/Ficheros%20de%20Est%C3%ADmulos) y son archivos .vhd. El código que vamos a comentar es [el siguiente] (https://github.com/IvanCS-Chenfu/VHDL/blob/main/Simulaci%C3%B3n%20Vivado/Ficheros%20de%20Est%C3%ADmulos/ROM_Estimulos.txt) 
 
 En un principio añadimos en la arquitectura del Test_Bench las entidades de las cuales queremos realizar el test bench. Lo unico que cambiaremos es que en vez de poner ```entity``` podnremos ```component```
 
@@ -53,7 +53,7 @@ DUT2 : MUX generic map(n) port map(Direccion => Direccion, Dato => Dato_MUX, Tab
 
 Finalmente lo único que nos queda es nuestro proceso de esímulos de fichero.
 
-Nuestro fichero de estímulos tendra el siguiente formato.
+Nuestro [fichero de estímulos](https://github.com/IvanCS-Chenfu/VHDL/blob/main/Simulaci%C3%B3n%20Vivado/Ficheros%20de%20Est%C3%ADmulos/ROM_Estimulos.txt) tendra el siguiente formato.
 ```
 # Delay Time (ns)	Input (Direccion(3)).
 
@@ -80,7 +80,7 @@ file_open(  Input_File, "C:\Users\sisauto\Desktop\Ejercicio3SEA\ROM_Estimulos.tx
 file_open( Output_File, "C:\Users\sisauto\Desktop\Ejercicio3SEA\ROM_Estimulos.csv", write_mode );
 ```
 
-Y finalmente, habrña que decir cuantos bits de nuestro fichero de estímulos corresponden a cada entrada.
+Y finalmente, habrña que decir cuantos bits de nuestro fichero de estímulos corresponden a cada entrada (en este caso solo hay una entrada).
 ```vhd
 Direccion <= TO_STDLOGICVECTOR( Input_Data )(n-1 downto 0);
 ```
