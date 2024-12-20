@@ -10,5 +10,5 @@
    - [Entidad en otro Fichero](https://github.com/IvanCS-Chenfu/ESP32/wiki/Obtener-Datos-ESP)
    - [Funciones Raras](https://github.com/IvanCS-Chenfu/ESP32/wiki/Obtener-Datos-ESP)
    - [Simulación en Vivado](https://github.com/IvanCS-Chenfu/VHDL/wiki/Simulaci%C3%B3n-En-Vivado)
-   - [De Vivado a Zybo](https://github.com/IvanCS-Chenfu/ESP32/wiki/Obtener-Datos-ESP)
+   - [De Vivado a Zybo](https://github.com/IvanCS-Chenfu/VHDL/wiki/De-Vivado-a-Zybo)
 - [Home](https://github.com/IvanCS-Chenfu/IvanCS-Chenfu/wiki)
