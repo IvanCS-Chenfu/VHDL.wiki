@@ -50,7 +50,48 @@ Dentro del begin de la arquitectura añadiremos tantas DUTs como entidades tenga
 DUT1 : ROM generic map(n) port map(Direccion => Direccion, Dato => Dato_ROM);
 DUT2 : MUX generic map(n) port map(Direccion => Direccion, Dato => Dato_MUX, Tabla_ROM => Tabla_ROM);
 ```
+Las entradas se pueden controlar tanto por el fichero de estímulos como en el propio test bench, por ejemplo, si se tienen señales del "clk", "clock_Enable", "reset", "trigger", etc, se pueden añadir estas funciones también:
 
+```vhd
+CLOCK : process
+    begin
+        clk <= '0';
+        wait for SEMI_PERIODO;
+        clk <= '1';
+        wait for SEMI_PERIODO;
+end process CLOCK;
+
+CLOCK_E : process
+    begin
+        cke <= '0';
+        wait;
+end process CLOCK_E;
+
+RESETEAR : process
+    begin
+        reset <= '0';
+        wait for 4*20*PERIODO;
+        reset <= '1';
+        wait for PERIODO;
+        reset <= '0';
+        wait;
+end process RESETEAR;
+
+TRIGG : process
+    begin
+        for i in 0 to 22 loop
+            Trigger <= '1';
+            wait for PERIODO_3;
+            Trigger <= '0';
+            wait for PERIODO;
+        end loop;
+        
+        Trigger <= '1';
+        wait for PERIODO;
+        Trigger <= '0';
+        wait for PERIODO;
+end process TRIGG;
+```
 Finalmente lo único que nos queda es nuestro proceso de esímulos de fichero.
 
 Nuestro [fichero de estímulos](https://github.com/IvanCS-Chenfu/VHDL/blob/main/Simulaci%C3%B3n%20Vivado/Ficheros%20de%20Est%C3%ADmulos/ROM_Estimulos.txt) tendra el siguiente formato.
